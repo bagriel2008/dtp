@@ -1,0 +1,17 @@
+moviedb:
+  target: dev
+  outputs:
+    dev:
+      dataset: dbt
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+
+      # inserir aqui o caminho absoluto para a sua service-account gerada pela GCP, ex.:
+      keyfile: C:\Users\PC GAMER\Desktop\dtp\dtp2026-eng-desafio-final-esqueleto\service-account.json
+
+      location: US
+      method: service-account
+      priority: interactive
+      project: analise-filmes-496919
+      threads: 6
+      type: bigquery

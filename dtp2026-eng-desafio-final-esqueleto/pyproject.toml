@@ -1,0 +1,13 @@
+[project]
+name = "desafio-final-dtp"
+version = "0.1.0"
+description = "Projeto final do DTP 2026 - Trilha de Engenharia de Dados"
+requires-python = ">=3.11"
+dependencies = [
+  "dbt-bigquery>=1.11.1",
+  "dbt-core>=1.11.10",
+  "google-cloud-storage>=3.1.1",
+  "pandas>=2.3.3",
+  "pyarrow>=24.0.0",
+  "requests>=2.34.2",
+]

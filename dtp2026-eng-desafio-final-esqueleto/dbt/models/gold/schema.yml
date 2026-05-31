@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: gold_ft_movies
+    description: Fato principal de filmes com métricas financeiras e de audiência.
+  - name: gold_dm_movie
+    description: Dimensão de filmes com atributos descritivos e texto.
+  - name: gold_dm_date
+    description: Dimensão calendário derivada das datas de lançamento.
+  - name: gold_dm_genre
+    description: Dimensão de gêneros TMDB.
+  - name: gold_movie_genres
+    description: Relação N:N entre filmes e gêneros.
+  - name: gold_ft_movie_reviews
+    description: Fato de reviews com autor, nota e conteúdo.
+  - name: gold_dm_company
+    description: Dimensão de produtoras derivada de dados de produção.
+  - name: gold_movie_companies
+    description: Relação N:N entre filmes e produtoras.
+  - name: gold_dm_language
+    description: Dimensão de idiomas falados.
+  - name: gold_movie_languages
+    description: Relação N:N entre filmes e idiomas.

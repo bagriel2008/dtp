@@ -1,0 +1,9 @@
+sources:
+  - name: moviedb_bronze
+    schema: bronze
+    database: analise-filmes-496919
+    tables:
+      - name: movies
+      - name: movie_details
+      - name: movie_reviews
+      - name: genres

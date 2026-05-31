@@ -1,0 +1,6 @@
+dbt-bigquery>=1.11.1
+dbt-core>=1.11.10
+pandas>=2.1
+pyarrow>=12.0
+requests>=2.31
+google-cloud-storage>=3.20

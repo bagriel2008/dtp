@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: silver_movies
+    description: Tabela tipada de filmes descoberta pelo endpoint discover/movie.
+    columns:
+      - name: movie_id_tmdb
+        description: ID do filme no TMDB.
+        tests: [not_null]
+      - name: title
+        description: Título do filme.
+      - name: release_date
+        description: Data de lançamento do filme.
+  - name: silver_movie_details
+    description: Detalhes enriquecidos de cada filme com budget, revenue, runtime, produção e idiomas.
+  - name: silver_genres
+    description: Referência de gêneros TMDB.
+  - name: silver_movie_reviews
+    description: Reviews de filmes no grão de uma review por linha.
+  - name: silver_production_companies
+    description: Dimensão de produtoras derivada de movie_details.
+  - name: silver_movie_companies
+    description: Relação N:N entre filmes e produtoras.
+  - name: silver_spoken_languages
+    description: Dimensão de idiomas falados derivada de movie_details.
+  - name: silver_movie_languages
+    description: Relação N:N entre filmes e idiomas falados.
+

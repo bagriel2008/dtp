@@ -1,0 +1,17 @@
+# Credenciais e Segredos
+keys/*.json
+service-account.json
+
+
+# Ambiente Virtual e Python
+.venv/
+__pycache__/
+*.pyc
+.ruff_cache
+dbt_internal_packages/
+
+# Dados locais (Bronze)
+bronze_data/
+
+# IDEs
+.vscode/
