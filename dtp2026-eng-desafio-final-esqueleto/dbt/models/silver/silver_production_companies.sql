@@ -1,7 +1,7 @@
 {{ config(materialized='table') }}
 --Dimensão candidata de empresas, derivada do array production_companies presente no grão de detalhes do filme.
 
-select distinct
+select
     cast(movie_id_tmdb as int64) as movie_id_tmdb,
     cast(company.id as int64) as company_id_tmdb,
     trim(cast(company.name as string)) as name,

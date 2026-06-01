@@ -130,7 +130,7 @@ def extrair_reviews_filmes(movie_ids, extraction_date):
 
     with ThreadPoolExecutor(max_workers=5) as executor:
         results = executor.map(baixar_uma_review, movie_ids)
-        # Como cada filme retorna uma lista de reviews, precisamos "achatar" a lista final
+        # Como cada filme retorna uma lista de reviews, preciso "achatar" a lista final para ter um registro por review
         records = [item for sublist in results for item in sublist]
 
     df = pandas_from_records(records)
